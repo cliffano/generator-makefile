@@ -28,6 +28,7 @@ deps:
 	npm install .
 
 deps-extra-apt:
+	apt-get update
 	apt-get install -y markdownlint
 
 ########################################
