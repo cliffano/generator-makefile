@@ -1,5 +1,9 @@
 export default function (plop) {
 
+  plop.setHelper('eq', function (a, b) {
+    return a === b;
+  });
+
   plop.setHelper('copyrightYear', function () {
     return new Date().getFullYear();
   });
@@ -74,6 +78,7 @@ export default function (plop) {
         templateFiles: [
           'templates/makefile/.*/*/*/*',
           'templates/makefile/.*/*/*',
+          'templates/makefile/.*/*',
           'templates/makefile/**/.*',
           'templates/makefile/**/*'
         ]
